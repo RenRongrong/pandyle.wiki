@@ -2,6 +2,16 @@
 * [项目简介](https://github.com/RenRongrong/pandyle/wiki/项目简介)
 * [极速上手](https://github.com/RenRongrong/pandyle/wiki/极速上手)
 ## VM类
+* [创建](https://github.com/RenRongrong/pandyle/wiki/VM:创建)
+* [set](https://github.com/RenRongrong/pandyle/wiki/VM:set)
+* [get](https://github.com/RenRongrong/pandyle/wiki/VM:get)
 ## 模板语法
+* [文本插值](https://github.com/RenRongrong/pandyle/wiki/模板语法:文本插值)
+* [属性绑定](https://github.com/RenRongrong/pandyle/wiki/模板语法:属性绑定)
+* [循环](https://github.com/RenRongrong/pandyle/wiki/模板语法:循环)
+* [条件判断](https://github.com/RenRongrong/pandyle/wiki/模板语法:条件判断)
+* [上下文](https://github.com/RenRongrong/pandyle/wiki/模板语法:上下文)
 ## Inputs类
+* [Inputs类](https://github.com/RenRongrong/pandyle/wiki/Inputs类)
 ## 组件
+* [组件](https://github.com/RenRongrong/pandyle/wiki/组件)
