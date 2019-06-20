@@ -16,3 +16,4 @@
 * [Inputs类](https://github.com/RenRongrong/pandyle/wiki/Inputs类)
 ## 组件
 * [组件](https://github.com/RenRongrong/pandyle/wiki/组件)
+* [组件的私有数据](https://github.com/RenRongrong/pandyle/wiki/组件的私有数据)
