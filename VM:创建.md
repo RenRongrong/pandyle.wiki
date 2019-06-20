@@ -14,3 +14,9 @@ pandyle由VM管理数据和模板之间的数据绑定。
             var vm = new Pandyle.VM($('.class'), data);
     
     3. 如果选择器对应多个元素，vm将同时作用于这些元素，vm中的数据更改时，这些元素也将同时更新。
+
+    4. 如果autoRun参数设置为false，则需要在下面调用VM.run()函数来渲染模板。
+
+            var vm = $('.main').vm(data, false);
+            ...  //在此可以对vm进行一些设置
+            vm.run();  //渲染模板
