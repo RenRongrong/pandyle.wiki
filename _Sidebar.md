@@ -11,6 +11,7 @@
 * [循环](https://github.com/RenRongrong/pandyle/wiki/模板语法:循环)
 * [条件判断](https://github.com/RenRongrong/pandyle/wiki/模板语法:条件判断)
 * [上下文](https://github.com/RenRongrong/pandyle/wiki/模板语法:上下文)
+* [别名](https://github.com/RenRongrong/pandyle/wiki/模板语法:别名)
 ## Inputs类
 * [Inputs类](https://github.com/RenRongrong/pandyle/wiki/Inputs类)
 ## 组件
