@@ -20,3 +20,13 @@ pandyle由VM管理数据和模板之间的数据绑定。
             var vm = $('.main').vm(data, false);
             ...  //在此可以对vm进行一些设置
             vm.run();  //渲染模板
+
+* 注意事项：
+  一个元素（包含它内部的所有子元素）只能创建一个VM，例如：
+
+            <div class="main">
+                <div class="sub"></div>
+            </div>
+            <div class="foot"></div>
+
+  在上面的代码中，如果对$('.main')创建了VM，则不能再对$('.sub')创建VM，但可以对$('.foot')创建VM。
